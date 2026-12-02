@@ -26,10 +26,8 @@ const currentHostname = hostname();
 function normalizeDescription(description) {
 	const normalizedDescription = description.replaceAll(/\s+/g, " ").trim();
 
-	if (normalizedDescription.length < 20) {
-		throw new Error(
-			"Describe both the friction and what would prevent it using at least 20 characters.",
-		);
+	if (normalizedDescription.length === 0) {
+		throw new Error("Describe the friction and what would prevent it.");
 	}
 
 	if (normalizedDescription.length > 1_000) {
