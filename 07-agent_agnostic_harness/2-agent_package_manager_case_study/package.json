@@ -17,7 +17,7 @@
 		"harness:optimization:remove": "node etc/agent-harness/removePotentialHarnessOptimization.mjs",
 		"test:integration": "vitest run --config vitest.integration.config.ts",
 		"db:up": "docker compose up -d",
-		"db:wait": "node scripts/wait-for-db.mjs",
+		"db:wait": "node etc/wait-for-db.mjs",
 		"db:reset": "npm run db:wait && npm run db:schema && npm run db:seed",
 		"db:schema": "docker compose exec -T postgres psql -U retail -d retail -f /dev/stdin < database/schema.sql",
 		"db:seed": "docker compose exec -T postgres psql -U retail -d retail -f /dev/stdin < database/seed.sql",
