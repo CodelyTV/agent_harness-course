@@ -1,0 +1,7 @@
+version = 1
+name = "Codely Atelier"
+
+[setup]
+script = """
+apm install --frozen --target codex && npm ci
+"""
